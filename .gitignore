@@ -1,0 +1,20 @@
+
+# Python virtual environment
+venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local database - personal expense records
+database/*.db
+
+# Claude configuration
+.claude/

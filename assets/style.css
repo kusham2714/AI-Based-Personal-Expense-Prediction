@@ -1,0 +1,62 @@
+
+/* Main App Background */
+.stApp {
+    background-color: #101827;
+    color: #ffffff;
+}
+
+/* Main Heading */
+h1 {
+    color: #60A5FA;
+    font-weight: 800;
+}
+
+/* Section Headings */
+h2, h3 {
+    color: #93C5FD;
+}
+
+/* Dashboard Metric Cards */
+[data-testid="stMetric"] {
+    background-color: #1E293B;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+}
+
+/* Metric Labels */
+[data-testid="stMetricLabel"] {
+    color: #CBD5E1;
+}
+
+/* Metric Values */
+[data-testid="stMetricValue"] {
+    color: #38BDF8;
+    font-weight: bold;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #2563EB;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.stTextInput input,
+.stNumberInput input {
+    border-radius: 8px;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+}
+
+/* Dividers */
+hr {
+    border-color: #334155;
+}
